@@ -1,0 +1,43 @@
+(.venv) PS C:\Users\shyam\OneDrive\Desktop\SDE\RAG> python -m src.ingest
+Ignoring wrong pointing object 11 0 (offset 0)
+Ignoring wrong pointing object 13 0 (offset 0)
+Ignoring wrong pointing object 15 0 (offset 0)
+Ignoring wrong pointing object 17 0 (offset 0)
+Ignoring wrong pointing object 19 0 (offset 0)
+Ignoring wrong pointing object 21 0 (offset 0)
+Ignoring wrong pointing object 24 0 (offset 0)
+Ignoring wrong pointing object 39 0 (offset 0)
+Ignoring wrong pointing object 41 0 (offset 0)
+Ignoring wrong pointing object 59 0 (offset 0)
+Ignoring wrong pointing object 63 0 (offset 0)
+Ignoring wrong pointing object 146 0 (offset 0)
+Ignoring wrong pointing object 160 0 (offset 0)
+Ignoring wrong pointing object 165 0 (offset 0)
+Ignoring wrong pointing object 167 0 (offset 0)
+Ignoring wrong pointing object 169 0 (offset 0)
+Ignoring wrong pointing object 171 0 (offset 0)
+Ignoring wrong pointing object 174 0 (offset 0)
+Ignoring wrong pointing object 176 0 (offset 0)
+Ignoring wrong pointing object 179 0 (offset 0)
+Ignoring wrong pointing object 184 0 (offset 0)
+Ignoring wrong pointing object 186 0 (offset 0)
+Ignoring wrong pointing object 203 0 (offset 0)
+Ignoring wrong pointing object 204 0 (offset 0)
+Found 3 PDF file(s).
+Created 175 text chunk(s).
+
+Source: mars_2020_edl_press_kit.pdf | Page: 1 | Chunk: 0
+Mars Entry, Descent, and Landing (EDL) Angela Krenn Deputy Chief Architect (Acting) Space Technology Mission Directorate NASA – STMD February 2025 Moon to Mars Architecture Workshops 1 Mars Room
+
+Source: mars_2020_edl_press_kit.pdf | Page: 2 | Chunk: 0
+What is EDL? •EDL is one of the highest-risk phases of spaceflight; during EDL, the spacecraft enters and transits a planetary atmosphere, decelerates, and touches down onto the planetary surface. •Through EDL, NASA will place astronauts and payloads at planned surface locations for exploration and science, as well as near surface infrastructure such as habitats, supplies, surface mobility vehicle
+
+Source: mars_2020_edl_press_kit.pdf | Page: 3 | Chunk: 0
+EDL Phases Entry begins at atmospheric entry interface, when vehicle aerodynamic forces and aerothermal heating induced by the atmosphere become non-negligible. During this phase, a spacecraft must manage aerodynamic forces and thermal loads to successfully decelerate the vehicle from hypersonic velocities. Large variabilities in the atmospheric entry point, atmospheric density, and vehicle aerody
+
+Source: mars_2020_edl_press_kit.pdf | Page: 3 | Chunk: 1
+ally occurs during supersonic flight. Heritage Mars descent approaches include parachutes and retropropulsion systems, thrusters that fire against the direction of travel. •Heritage parachute systems are un-steerable; wind drift can add a kilometer or more of error. •Retropropulsive maneuvers can help avoid hazards and reduce touchdown distance from the intended landing site, relying on navigation
+
+Source: mars_2020_edl_press_kit.pdf | Page: 3 | Chunk: 2
+ms for touchdown. Retropropulsive landing system engines induce plume-surface interaction (PSI) with the ground. PSI can lead to surface erosion below the lander and ejected debris, which pose a risk to the landing vehicle and nearby surface assets.
+(.venv) PS C:\Users\shyam\OneDrive\Desktop\SDE\RAG> 
